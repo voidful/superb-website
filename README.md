@@ -53,3 +53,5 @@ with
   "not op_mini all"
 ],
 ```
+
+[Dependencies](package.json) · [Source](src)
